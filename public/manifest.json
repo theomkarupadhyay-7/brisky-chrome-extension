@@ -1,0 +1,16 @@
+
+{
+  "manifest_version": 3,
+  "name": "BriskyForms",
+  "version": "1.0.0",
+  "description": "Fill forms faster with your saved personal information.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BriskyForms"
+  },
+  "options_page": "options.html"
+}
