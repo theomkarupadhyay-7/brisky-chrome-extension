@@ -10,6 +10,10 @@ A Chrome extension that saves your details once and fills forms in a click.
 - Fill form fields with one button
 - You review and submit the form yourself
 
+## Development Screenshots
+
+
+
 ## Installation
 1. Clone this repo
 2. Open `chrome://extensions`
