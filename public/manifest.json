@@ -6,7 +6,8 @@
   "description": "Fill forms faster with your saved personal information.",
   "permissions": [
     "storage",
-    "activeTab"
+    "activeTab",
+    "scripting"
   ],
   "action": {
     "default_popup": "popup.html",

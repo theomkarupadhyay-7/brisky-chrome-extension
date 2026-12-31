@@ -4,14 +4,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BriskyForms<title>
+  <title>BriskyForms</title>
+
+  <style>
+    body {
+      width: 320px;
+      min-height: 180px;
+      padding: 20px;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      color: #222;
+      background: #ffffff;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #2563eb;
+    }
+
+    button {
+      padding: 10px 14px;
+      margin: 5px 3px;
+      cursor: pointer;
+    }
+
+    #status {
+      font-size: 13px;
+    }
+  </style>
 </head>
+
 <body>
   <h1>BriskyForms</h1>
- <p>Fill once. Fill faster.</p>
+  <p>Fill once. Fill faster.</p>
 
   <button id="fillBtn">Fill Form</button>
   <button id="settingsBtn">My Profile</button>
+
+  <p id="status"></p>
 
   <script src="popup.js"></script>
 </body>
