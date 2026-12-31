@@ -22,11 +22,67 @@ function identifyField(field) {
     return "email";
   }
 
+  if (/alt.*phone|alternate.*phone|secondary.*phone|other.*phone|alt.*mobile/.test(description)) {
+    return "alternatePhone";
+  }
+
   if (type === "tel" || /phone|mobile|contact number/.test(description)) {
     return "phone";
   }
 
-  if (/college|university|institution/.test(description)) {
+  if (type === "date" || /dob|date.?of.?birth|birth.?date/.test(description)) {
+    return "dob";
+  }
+
+  if (/\bgender\b|\bsex\b/.test(description)) {
+    return "gender";
+  }
+
+  if (/first.?name|given.?name|\bfname\b/.test(description)) {
+    return "firstName";
+  }
+
+  if (/middle.?name|\bmname\b/.test(description)) {
+    return "middleName";
+  }
+
+  if (/last.?name|surname|family.?name|\blname\b/.test(description)) {
+    return "lastName";
+  }
+
+  if (/full.?name|your.?name|\bname\b/.test(description)) {
+    return "name";
+  }
+
+  if (/pin.?code|postal.?code|zip.?code|\bpincode\b|\bzip\b/.test(description)) {
+    return "pinCode";
+  }
+
+  if (/\bcity\b|\btown\b/.test(description)) {
+    return "city";
+  }
+
+  if (/\bstate\b|\bprovince\b/.test(description)) {
+    return "state";
+  }
+
+  if (/\bcountry\b|\bnation\b/.test(description)) {
+    return "country";
+  }
+
+  if (/address.?line|street.?address/.test(description)) {
+    return "addressLine";
+  }
+
+  if (/address|street|location/.test(description)) {
+    return "address";
+  }
+
+  if (/university/.test(description)) {
+    return "university";
+  }
+
+  if (/college|institution/.test(description)) {
     return "college";
   }
 
@@ -34,12 +90,28 @@ function identifyField(field) {
     return "degree";
   }
 
-  if (/address|street|location/.test(description)) {
-    return "address";
+  if (/branch|department|specialization|major|stream/.test(description)) {
+    return "branch";
   }
 
-  if (/full.?name|your.?name|first.?name|last.?name/.test(description)) {
-    return "name";
+  if (/roll.?no|roll.?number|enrollment|registration.?no|\busn\b|\bprn\b/.test(description)) {
+    return "rollNumber";
+  }
+
+  if (/grad.*year|passing.*year|year.*of.*passing/.test(description)) {
+    return "graduationYear";
+  }
+
+  if (/current.*year|year.*of.*study|academic.*year/.test(description)) {
+    return "currentYear";
+  }
+
+  if (/semester|\bsem\b/.test(description)) {
+    return "semester";
+  }
+
+  if (/\bcgpa\b|\bgpa\b|grade.?point/.test(description)) {
+    return "cgpa";
   }
 
   return null;

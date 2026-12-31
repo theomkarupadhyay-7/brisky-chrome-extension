@@ -1,42 +1,149 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BriskyForms - My Profile</title>
+  <link rel="stylesheet" href="options.css">
 </head>
 <body>
 
-  <h1>BriskyForms</h1>
-  <h2>My Profile</h2>
-  <p>Save your details once. Fill forms faster.</p>
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <h1>BriskyForms</h1>
+          <p class="tagline">Save your details once. Fill forms faster.</p>
+        </div>
+      </div>
+    </header>
 
-  <form id="profileForm">
+    <form id="profileForm">
 
-    <label>Full Name</label>
-    <input type="text" id="name" placeholder="Enter your full name">
+      <section class="section-card">
+        <h2 class="section-title">Personal</h2>
+        <div class="grid">
+          <div class="field">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Enter first name">
+          </div>
+          <div class="field">
+            <label for="middleName">Middle Name</label>
+            <input type="text" id="middleName" placeholder="Enter middle name">
+          </div>
+          <div class="field">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Enter last name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="Enter phone number">
+          </div>
+          <div class="field">
+            <label for="alternatePhone">Alternate Phone</label>
+            <input type="tel" id="alternatePhone" placeholder="Enter alternate phone">
+          </div>
+          <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob">
+          </div>
+          <div class="field">
+            <label for="gender">Gender <span class="optional">(optional)</span></label>
+            <select id="gender">
+              <option value="">Select gender</option>
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+              <option value="Non-binary">Non-binary</option>
+              <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+      </section>
 
-    <label>Email</label>
-    <input type="email" id="email" placeholder="Enter your email">
+      <section class="section-card">
+        <h2 class="section-title">Address</h2>
+        <div class="grid">
+          <div class="field full">
+            <label for="addressLine">Address Line</label>
+            <input type="text" id="addressLine" placeholder="House no., street, area">
+          </div>
+          <div class="field">
+            <label for="city">City</label>
+            <input type="text" id="city" placeholder="Enter city">
+          </div>
+          <div class="field">
+            <label for="state">State</label>
+            <input type="text" id="state" placeholder="Enter state">
+          </div>
+          <div class="field">
+            <label for="pinCode">PIN Code</label>
+            <input type="text" id="pinCode" placeholder="Enter PIN code">
+          </div>
+          <div class="field">
+            <label for="country">Country</label>
+            <input type="text" id="country" placeholder="Enter country">
+          </div>
+        </div>
+      </section>
 
-    <label>Phone Number</label>
-    <input type="tel" id="phone" placeholder="Enter phone number">
+      <section class="section-card">
+        <h2 class="section-title">College</h2>
+        <div class="grid">
+          <div class="field">
+            <label for="college">College</label>
+            <input type="text" id="college" placeholder="Enter college name">
+          </div>
+          <div class="field">
+            <label for="university">University</label>
+            <input type="text" id="university" placeholder="Enter university name">
+          </div>
+          <div class="field">
+            <label for="degree">Degree</label>
+            <input type="text" id="degree" placeholder="e.g. B.Tech, B.Sc">
+          </div>
+          <div class="field">
+            <label for="branch">Branch</label>
+            <input type="text" id="branch" placeholder="e.g. Computer Science">
+          </div>
+          <div class="field">
+            <label for="rollNumber">Roll Number</label>
+            <input type="text" id="rollNumber" placeholder="Enter roll number">
+          </div>
+          <div class="field">
+            <label for="currentYear">Current Year</label>
+            <input type="text" id="currentYear" placeholder="e.g. 3rd Year">
+          </div>
+          <div class="field">
+            <label for="semester">Semester</label>
+            <input type="text" id="semester" placeholder="e.g. 6th">
+          </div>
+          <div class="field">
+            <label for="graduationYear">Graduation Year</label>
+            <input type="text" id="graduationYear" placeholder="e.g. 2027">
+          </div>
+          <div class="field">
+            <label for="cgpa">CGPA</label>
+            <input type="text" id="cgpa" placeholder="e.g. 8.75">
+          </div>
+        </div>
+      </section>
 
-    <label>College</label>
-    <input type="text" id="college" placeholder="Enter college name">
+      <div class="actions">
+        <p id="status"></p>
+        <button type="submit" class="save-btn">Save Profile</button>
+      </div>
 
-    <label>Degree</label>
-    <input type="text" id="degree" placeholder="Enter your degree">
+    </form>
 
-    <label>Address</label>
-    <textarea id="address" placeholder="Enter your address"></textarea>
-
-    <button type="submit">Save Profile</button>
-
-    <p id="status"></p>
-
-  </form>
+    <footer class="footer">
+      Made to save your time · BriskyForms
+    </footer>
+  </main>
 
   <script src="options.js"></script>
 </body>
