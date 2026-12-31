@@ -16,9 +16,16 @@ A Chrome extension that saves your details once and fills forms in a click.
 
 ## Installation
 1. Clone this repo
-2. Open `chrome://extensions`
-3. Turn on Developer mode
-4. Click **Load unpacked** and select the project folder
+2. Install dependencies:
+
+`npm install`
+
+Build the extension:
+
+`npm run build`
+3. Open `chrome://extensions`
+4. Turn on Developer mode
+5. Click **Load unpacked** and select the project folder
 
 ## Built with
 HTML, JavaScript, Chrome Extensions API (Manifest V3)
